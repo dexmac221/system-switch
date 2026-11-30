@@ -6,7 +6,8 @@ vision reasoner in Doom* (Gianluca Bailo, 2026), [arXiv:2610.09683](https://arxi
 ([PDF](https://arxiv.org/pdf/2610.09683)).
 
 Since November 2026 it also holds the code and data of the follow-up paper *System Switch II: What to Defer
-and What to Teach* (Gianluca Bailo, 2026; arXiv link to follow): what the thinker faces on the deferred
+and What to Teach* (Gianluca Bailo, 2026), on Zenodo:
+[doi:10.5281/zenodo.24686871](https://doi.org/10.5281/zenodo.24686871): what the thinker faces on the deferred
 questions, a gate that predicts where the thinker fixes the actor, the decision models released after the
 first paper, and a teacher mode in which a language model labels the states selected by the gate, with the
 game paused, to train the fast model. See [System Switch II](#system-switch-ii) below.
@@ -119,9 +120,18 @@ Frames and videos of the rounds are not included.
   doi           = {10.48550/arXiv.2610.09683},
   url           = {https://arxiv.org/abs/2610.09683}
 }
+
+@misc{bailo2026systemswitch2,
+  title         = {System Switch II: What to Defer and What to Teach},
+  author        = {Gian Luca Bailo},
+  year          = {2026},
+  publisher     = {Zenodo},
+  doi           = {10.5281/zenodo.24686871},
+  url           = {https://doi.org/10.5281/zenodo.24686871}
+}
 ```
 
 ## License
 
-Apache License 2.0; see `LICENSE` and `NOTICE` for the third-party work this builds on. The paper is on
-arXiv under CC BY 4.0.
+Apache License 2.0; see `LICENSE` and `NOTICE` for the third-party work this builds on. The first paper is on
+arXiv and the second on Zenodo, both under CC BY 4.0.
