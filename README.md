@@ -10,7 +10,8 @@ and What to Teach* (Gianluca Bailo, 2026), on Zenodo:
 [doi:10.5281/zenodo.24686871](https://doi.org/10.5281/zenodo.24686871): what the thinker faces on the deferred
 questions, a gate that predicts where the thinker fixes the actor, the decision models released after the
 first paper, and a teacher mode in which a language model labels the states selected by the gate, with the
-game paused, to train the fast model. See [System Switch II](#system-switch-ii) below.
+game paused, to train the fast model. See [System Switch II](#system-switch-ii) below. Its teaching data are also
+on Hugging Face: [dexmac/system-switch-ii](https://huggingface.co/datasets/dexmac/system-switch-ii).
 
 A fast "System One" typed-decision actor plays Doom through
 [doomLaya](https://github.com/azalio/doomLaya) and takes every decision. A gate watches the recent
@@ -106,6 +107,10 @@ The teaching rounds used doomLaya with `agent.py --wait-model --realtime 0` and 
 (`src/teacher_round.sh`); the teacher was Gemma 4 31B or DeepSeek V4.1 Flash through Ollama. Students were
 fine-tuned with doomLaya's `training/finetune.py` (`--encoder-last 3`, learning rate 1e-4, five epochs; up to fifteen for two runs).
 Frames and videos of the rounds are not included.
+
+The teaching data (`data/teacher`: the labels of the four rounds, the students' training sets and logs, the
+evaluation games and their decisions) are also published as a Hugging Face dataset, with a description of
+every field: [dexmac/system-switch-ii](https://huggingface.co/datasets/dexmac/system-switch-ii).
 
 ## Citation
 
